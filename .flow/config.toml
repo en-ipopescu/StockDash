@@ -1,0 +1,8 @@
+[project]
+name = "StockDash"
+task_id_prefix = "SD"
+task_id_format = "0001"
+
+[tools]
+[tools.turbine]
+enabled = true
